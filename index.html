@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/bcon_78_VataliiDevX/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArtistsHub</title>
+    <meta
+      name="description"
+      content="Artists Hub is a modern platform where users can explore featured musicians, discover detailed artist profiles, read feedback, and learn more about the project through a clean, intuitive interface."
+    />
+    <link rel="preconnect" href="https://sound-wave.b.goit.study" />
+    <link rel="dns-prefetch" href="https://sound-wave.b.goit.study" />
+    <link rel="preconnect" href="https://ftp.goit.study" />
+    <script type="module" crossorigin src="/bcon_78_VataliiDevX/index.js"></script>
+    <link rel="modulepreload" crossorigin href="/bcon_78_VataliiDevX/assets/vendor-C-kh9O4E.js">
+    <link rel="stylesheet" crossorigin href="/bcon_78_VataliiDevX/assets/index-VLpNWi5q.css">
+  </head>
+  <body>
+    <header class="header" id="header">
+  <div class="container">
+    <nav class="navigation">
+      <a href="./index.html" class="header-logo" aria-label="logo-icon">
+        <svg class="header-logo-icon">
+          <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#logo"></use>
+        </svg>
+      </a>
+      <ul class="header-list">
+        <li class="header-item">
+          <a href="#artists" class="menu-item"> Artists </a>
+        </li>
+        <li class="header-item">
+          <a href="#about" class="menu-item"> About Us </a>
+        </li>
+        <li class="header-item">
+          <a href="#feedback" class="menu-item"> Reviews </a>
+        </li>
+      </ul>
+      <div class="burger-btn">
+        <svg class="burger-icon" aria-label="burger-button">
+          <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#icon-burger"></use>
+        </svg>
+        <svg class="cross-icon hide" aria-label="close-button">
+          <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#icon-close"></use>
+        </svg>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<!-- header-menu-open -->
+<div class="menu-burger hide">
+  <nav class="menu-burger-modal">
+    <ul class="menu-burger-list">
+      <li class="menu-burger-item">
+        <a href="#artists" class="menu-burger-link">Artists</a>
+      </li>
+      <li class="menu-burger-item">
+        <a href="#about" class="menu-burger-link">About Us</a>
+      </li>
+      <li class="menu-burger-item">
+        <a href="#feedback" class="menu-burger-link">Reviews</a>
+      </li>
+    </ul>
+  </nav>
+</div>
+
+    <main>
+      <section class="hero">
+  <div class="container">
+    <div class="hero-text-content">
+      <h1 class="hero-title">Discover Your Next Favorite Artist Today</h1>
+      <p class="hero-desk">
+        Dive into a world of music discoveries with ArtistsHub – your personal
+        guide to the boundless universe of sound. Explore, filter, and learn
+        about your favorite artists all in one place.
+      </p>
+      <a href="#artists" class="hero-btn">
+        <span class="hero-btn-text">Explore Artists</span>
+        <svg width="24" height="24">
+          <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#icon-hero-btn-right-arrow"></use>
+        </svg>
+      </a>
+    </div>
+
+    <div class="hero-slider">
+      <div class="splide column" id="slider-left">
+        <div class="splide__track">
+          <ul class="splide__list"></ul>
+        </div>
+      </div>
+
+      <div class="splide column" id="slider-right">
+        <div class="splide__track">
+          <ul class="splide__list"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="artists section" id="artists">
+  <div class="container">
+    <div class="artists-title">
+      <p class="artists-text">Artists</p>
+      <h2 class="artists-main-title">Explore Your New Favorite Artists</h2>
+    </div>
+    <div class="artists-content" id="artists-content">
+      <div class="filters-wrapper">
+        <div class="filters-title">
+          <span>Filters</span>
+          <button
+            type="reset"
+            class="reset-btn js-reset-btn"
+            
+          >
+            Reset
+          </button>
+        </div>
+        <div class="filters-dropdown-wrapper">
+          <button
+            type="button"
+            class="filter-btn"
+          
+          >
+            Search and Filters<svg width="24" height="24">
+              <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#list-arrow-down"></use>
+            </svg>
+          </button>
+          <form class="filters" autocomplete="off">
+            <label class="search-box">
+              <input type="search" name="search" placeholder="Search" />
+              <svg class="search-form-icon" width="24" height="24">
+                <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#search"></use>
+              </svg>
+            </label>
+
+            <div class="select" data-select data-select-name="sortName">
+              <input
+                class="select-input"
+                type="hidden"
+                name="sorting"
+                value="default"
+              />
+
+              <button
+                class="select-btn"
+                type="button"
+                name="sorting"
+               
+              >
+                Sorting<svg width="24" height="24">
+                  <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#list-arrow-down"></use>
+                </svg>
+              </button>
+              <div class="select-list-wrapper is-hidden">
+                <ul class="select-list" data-select-list>
+                  <li class="select-item" data-value="default">Default</li>
+                  <li class="select-item" data-value="az">A-Z</li>
+                  <li class="select-item" data-value="za">Z-A</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="select" data-select data-select-name="genre">
+              <input
+                class="select-input"
+                type="hidden"
+                name="genre"
+                value="default"
+              />
+
+              <button
+                class="select-btn"
+                type="button"
+                name="genre"
+               
+              >
+                Genre
+                <svg width="24" height="24">
+                  <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#list-arrow-down"></use>
+                </svg>
+              </button>
+
+              <div class="select-list-wrapper is-hidden">
+                <ul class="select-list js-genres-list" data-select-list>
+                  <li class="select-item">All Genres</li>
+                </ul>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- loader -->
+      <div class="artists-loader loader is-hidden"></div>
+
+      <div class="artist-list-wrapper is-hidden">
+        <ul class="artists-list"></ul>
+
+        <div class="artists-not-found is-hidden">
+          <svg class="icon-info" width="40" height="40">
+            <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#error-circle"></use>
+          </svg>
+          <h3 class="artists-not-found-title">Silence on the stage…</h3>
+          <p class="artists-not-found-text">
+            Looks like no artists match your filters.<br />
+            Try changing them or hit "Reset Filters" to bring back the beat.
+          </p>
+          <button
+            type="reset"
+            class="artists-btn js-reset-btn"
+           
+          >
+            Reset filters
+          </button>
+        </div>
+
+        <div class="artists-pages"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="container section" id="about">
+  <div class="about-wrapper">
+    <picture class="about-picture">
+      <source
+        media="(min-width: 1440px)"
+        srcset="/bcon_78_VataliiDevX/assets/team-CUM0ZeJE.webp 1x, /bcon_78_VataliiDevX/assets/team@2x-CGv6oqBT.webp 2x"
+        type="image/webp"
+      />
+      <source
+        media="(min-width: 1440px)"
+        srcset="/bcon_78_VataliiDevX/assets/team-CxizVRS3.jpg 1x, /bcon_78_VataliiDevX/assets/team@2x-D9xy_-lH.jpg 2x"
+        width="640"
+        height="664"
+      />
+      <source
+        media="(min-width: 768px)"
+        srcset="/bcon_78_VataliiDevX/assets/team-tablet-DhH7BqpA.webp 1x, /bcon_78_VataliiDevX/assets/team-tablet@2x-DLMa4F-F.webp 2x"
+        type="image/webp"
+      />
+      <source
+        media="(min-width: 768px)"
+        srcset="/bcon_78_VataliiDevX/assets/team-tablet-yBO3U-97.jpg 1x, /bcon_78_VataliiDevX/assets/team-tablet@2x-2CEbFODt.jpg 2x"
+        width="704"
+        height="413"
+      />
+      <source
+        srcset="/bcon_78_VataliiDevX/assets/team-mobile-DkEwXF05.webp 1x, /bcon_78_VataliiDevX/assets/team-mobile@2x-BEIbjwl3.webp 2x"
+        type="image/webp"
+      />
+      <img
+        class="about-img"
+        src="/bcon_78_VataliiDevX/assets/team-mobile-u9b8M1-U.jpg"
+        srcset="/bcon_78_VataliiDevX/assets/team-mobile@2x-e7uDQooO.jpg"
+        alt="team picture"
+        width="280"
+        height="169"
+      />
+    </picture>
+
+    <div class="about-content-wrapper">
+      <svg class="about-icon" width="80" height="80">
+        <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#logo-icon"></use>
+      </svg>
+
+      <h2 class="about-title">About ArtistsHub</h2>
+      <p class="about-text">
+        At ArtistsHub, our mission is to connect music lovers with the artists
+        they adore. We strive to create a vibrant community where discovering
+        new music is as enjoyable as listening to it.
+      </p>
+    </div>
+  </div>
+</section>
+
+      <section id="feedback" class="feedback container section">
+  <h2 class="visually-hidden">Feedbacks our visitors</h2>
+  <div class="feedback-slider swiper" role="region" aria-live="polite">
+    <button
+      class="arrow-btn swiper-button-prev"
+      type="button"
+      aria-label="show previous feedback"
+    >
+      <svg class="left-arrow" width="24" height="24">
+        <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#left-arrow-btn"></use>
+      </svg>
+    </button>
+
+    <div class="swiper-wrapper"></div>
+
+    <button
+      class="arrow-btn swiper-button-next"
+      type="button"
+      aria-label="show next feedback"
+    >
+      <svg class="right-arrow" width="24" height="24">
+        <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#right-arrow-btn"></use>
+      </svg>
+    </button>
+
+    <div class="swiper-pagination"></div>
+  </div>
+  <button class="feedback-btn js-feedback-btn" type="button">
+    Leave feedback
+  </button>
+</section>
+
+    </main>
+    <footer class="footer-section">
+  <div class="container">
+    <a class="main-link-footer" href="./index.html" aria-label="go to homepage">
+      <svg class="icon-logo-footer" width="106" height="30">
+        <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#logo"></use>
+      </svg>
+    </a>
+    <nav class="nav-footer">
+      <ul class="nav-list-footer">
+        <li class="nav-item-footer">
+          <a class="nav-link-footer" href="#artists">Artists</a>
+        </li>
+        <li class="nav-item-footer">
+          <a class="nav-link-footer" href="#about">About us</a>
+        </li>
+        <li class="nav-item-footer">
+          <a class="nav-link-footer" href="#feedback">Reviews</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="wrraper-social-footer">
+      <ul class="social-list-footer">
+        <li class="social-item-footer">
+          <a
+            class="social-link-footer"
+            href="https://www.instagram.com/"
+            target="_blank"
+            aria-label="instagram link"
+          >
+            <svg class="social-icon-logo-footer" width="24" height="24">
+              <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#instagram"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="social-item-footer">
+          <a
+            class="social-link-footer"
+            href="https://www.facebook.com/"
+            target="_blank"
+            aria-label="facebook link"
+          >
+            <svg class="social-icon-logo-footer" width="30" height="30">
+              <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#facebook"></use>
+            </svg>
+          </a>
+        </li>
+        <li class="social-item-footer">
+          <a
+            class="social-link-footer"
+            href="https://www.youtube.com/"
+            target="_blank"
+            aria-label="youtube link"
+          >
+            <svg class="social-icon-logo-footer" width="32" height="32">
+              <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#youtube"></use>
+            </svg>
+          </a>
+        </li>
+      </ul>
+      <p class="footer-text">&#169; 2025 ArtistsHub. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+    <!-- BACKDROP WITH MODAL -->
+<div class="backdrop-with-modal">
+  <div class="modal">
+    <!-- Close button -->
+    <button class="modal-close-button" aria-label="close-button">
+      <svg class="modal-close-svg" width="32" height="32">
+        <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#icon-close"></use>
+      </svg>
+    </button>
+
+    <!-- loader -->
+    <div class="modal-loader loader is-hidden"></div>
+
+    <div class="modal-content is-hidden">
+      <h3 class="modal-main-heading"></h3>
+      <div class="modal-img-and-info-container">
+        <img class="modal-artist-img" src="" alt="artist-photo" />
+
+        <div class="modal-all-text-container">
+          <ul class="modal-basic-info-list">
+            <li class="modal-info-years-li">
+              <p class="modal-info-semibold-text">Years active</p>
+              <p class="modal-info-normal-text js-modal-years"></p>
+            </li>
+            <li class="modal-info-sex-li">
+              <p class="modal-info-semibold-text">Sex</p>
+              <p class="modal-info-normal-text js-modal-sex"></p>
+            </li>
+          </ul>
+
+          <ul class="modal-basic-info-list">
+            <li class="modal-info-members-li">
+              <p class="modal-info-semibold-text">Members</p>
+              <p class="modal-info-normal-text js-modal-members"></p>
+            </li>
+            <li class="modal-info-country-li">
+              <p class="modal-info-semibold-text">Country</p>
+              <p class="modal-info-normal-text js-modal-country"></p>
+            </li>
+          </ul>
+
+          <div class="modal-bio-container">
+            <p class="modal-info-bio">Biography</p>
+            <p class="modal-info-text js-modal-bio"></p>
+          </div>
+
+          <div class="modal-info-genres-container">
+            <ul class="modal-info-genres-list"></ul>
+          </div>
+        </div>
+      </div>
+
+      <h4 class="heading-before-table">Albums</h4>
+      <ul class="artist-modal-list"></ul>
+    </div>
+  </div>
+</div>
+
+    <div class="backdrop-feedback-modal js-backdrop-feedback-modal">
+  <div class="feedback-modal">
+    <button
+      type="button"
+      class="feedback-modal-btn js-feedback-modal-close-btn"
+      aria-label="close-button"
+    >
+      <svg class="feedback-modal-icon-cloce" width="32" height="32">
+        <use href="/bcon_78_VataliiDevX/assets/sprite-NhoF_h07.svg#icon-close"></use>
+      </svg>
+    </button>
+    <h2 class="feedback-modal-header">Submit feedback</h2>
+
+    <form class="feedback-modal-form" autocomplete="off">
+      <label for="name" class="feedback-modal-label"
+        >Name
+        <div class="error-wrapper">
+          <input
+            class="feedback-modal-input"
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Emily"
+          />
+          <span class="feedback-error-text" data-error-for="name"></span>
+        </div>
+      </label>
+
+      <label for="message" class="feedback-modal-label"
+        >Message
+        <div class="error-wrapper">
+          <textarea
+            class="feedback-modal-message-area"
+            id="message"
+            name="message"
+            rows="5"
+            placeholder="Type your message..."
+          ></textarea>
+          <span class="feedback-error-text" data-error-for="message"></span>
+        </div>
+      </label>
+
+      <div class="error-wrapper">
+        <div data-raty class="feedback-modal-star"></div>
+        <span class="feedback-error-text" data-error-for="rating"></span>
+      </div>
+      <button class="feedback-modal-submit-btn" type="submit">Submit</button>
+    </form>
+  </div>
+</div>
+<!-- <div id="toast-container"></div> -->
+
+
+  </body>
+</html>
