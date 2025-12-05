@@ -1,11 +1,11 @@
 {
-  "name": "artists-hub",
+  "name": "bcon_78_VataliiDevX",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/ArtistsHub/",
+    "build": "vite build --base=/bcon_78_VataliiDevX/",
     "preview": "vite preview"
   },
   "devDependencies": {
